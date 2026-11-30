@@ -1,6 +1,6 @@
 {
   "name": "mem",
-  "version": "0.20.5",
+  "version": "0.21.0",
   "description": "axs brain team memory: the right memory before the mistake, lessons saved when you correct the agent",
   "author": {
     "name": "Srino Systems eU",
@@ -10,8 +10,8 @@
     "server": {
       "type": "string",
       "title": "Server URL",
-      "description": "Your axs brain server (no trailing slash); keep the default for brain.axs.sh",
-      "default": "https://brain.axs.sh",
+      "description": "Your agexs brain server (no trailing slash); keep the default for the hosted one (brain.axs.sh works too)",
+      "default": "https://brain.agexs.dev",
       "required": false
     }
   }

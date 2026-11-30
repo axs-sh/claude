@@ -1,42 +1,42 @@
-# axs for Claude Code
+# agexs for Claude Code
 
-[axs brain](https://axs.sh/docs/brain) is shared team memory and rules for Claude Code: the right memory before the
+[agexs brain](https://axs.sh/docs/brain) is shared team memory and rules for Claude Code: the right memory before the
 agent makes the mistake, lessons saved when you correct it, and team rules that block or ask before a command.
 
 This repository is the Claude Code plugin marketplace of [axs](https://axs.sh). It has two plugins:
 
-- `axs@axs`: axs brain with the axs CLI's login. `axs install claude` installs it
+- `agexs@agexs`: agexs brain with the agexs CLI's login. `agexs install claude` installs it
   ([Connect your agents](https://axs.sh/docs/getting-started/agents)).
-- `brain@axs`: axs brain only, without the axs CLI.
+- `brain@agexs`: agexs brain only, without the agexs CLI.
 
-(`mem@axs` is the old name of `brain@axs`; install `brain@axs` instead.)
+(`axs@axs`, `brain@axs` and `mem@axs` are the old names in the old marketplace `axs-sh/claude`; `agexs install claude` moves them.)
 
 ## Install
 
 With the axs CLI ([install it](https://axs.sh/docs/getting-started)):
 
 ```
-axs login
-axs install claude
+agexs login
+agexs install claude
 ```
 
 Without the CLI:
 
 ```
-claude plugin marketplace add axs-sh/claude; claude plugin install brain@axs
+claude plugin marketplace add agexs-dev/claude; claude plugin install brain@agexs
 ```
 
-Then start Claude Code: it opens axs brain in the browser (or shows the link). Approve it and pick the team; the
+Then start Claude Code: it opens agexs brain in the browser (or shows the link). Approve it and pick the team; the
 MCP tools work in that same session.
 
-Update: `claude plugin marketplace update axs && claude plugin update brain@axs` (or `axs@axs`).
+Update: `claude plugin marketplace update agexs && claude plugin update brain@agexs` (or `agexs@agexs`).
 
 ## What it does
 
-- Hooks on session start, prompt, tool batch, shell commands and Stop send the event to axs brain; the answer adds
+- Hooks on session start, prompt, tool batch, shell commands and Stop send the event to agexs brain; the answer adds
   your rules and the matching memories to the agent's context, checks team rules, and asks for a lesson after a
   correction.
-- The MCP server (`https://brain.axs.sh/mcp`) gives the agent the memory tools: `memory_context`,
+- The MCP server (`https://brain.agexs.dev/mcp`) gives the agent the memory tools: `memory_context`,
   `memory_search`, `memory_get`, `memory_write`, `memory_update` and more.
 
 When the server is down or slow, Claude Code keeps working without memories: every hook gives up after 1 to 3
@@ -48,7 +48,7 @@ events. The device token is kept in the platform's secure credential store, neve
 
 ## Plans
 
-axs is a hosted service: Personal €12 a month, Team €20 per person a month, 14 days free.
+agexs is a hosted service: Personal €12 a month, Team €20 per person a month, 14 days free.
 See [Plans and billing](https://axs.sh/docs/account/billing).
 
 Docs: [axs.sh/docs](https://axs.sh/docs) · Other agents (Codex, Cursor, any MCP client):

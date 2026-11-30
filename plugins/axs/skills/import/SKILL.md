@@ -1,11 +1,11 @@
 ---
 name: import
-description: Import the user's existing agent notes (CLAUDE.md, AGENTS.md, GEMINI.md, .cursor/rules, copilot-instructions, .windsurfrules) into axs brain as separate memories. Use when the user says yes to the axs brain import offer, or asks to migrate, import or move their notes, rules or memories into axs brain.
+description: Import the user's existing agent notes (CLAUDE.md, AGENTS.md, GEMINI.md, .cursor/rules, copilot-instructions, .windsurfrules) into agexs brain as separate memories. Use when the user says yes to the agexs brain import offer, or asks to migrate, import or move their notes, rules or memories into agexs brain.
 ---
 
-# Import agent notes into axs brain
+# Import agent notes into agexs brain
 
-Turn the notes the user already keeps for agents into axs brain memories: one memory per lesson, the right type
+Turn the notes the user already keeps for agents into agexs brain memories: one memory per lesson, the right type
 and scope, no secrets, nothing written before the user saw the list.
 
 ## 1. Find the notes
@@ -17,7 +17,7 @@ Look in the current repo and the home folder, read each file in full:
 
 Tell the user in one line what you found (file and line count). Nothing found: say so and stop.
 
-## 2. Check what axs brain has
+## 2. Check what agexs brain has
 
 Call `memory_scopes` for the spaces and scope keys, and `memory_search` for the main topics of the notes, so
 you update existing memories instead of writing duplicates.

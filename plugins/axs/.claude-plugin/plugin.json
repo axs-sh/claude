@@ -1,7 +1,7 @@
 {
   "name": "axs",
-  "version": "0.1.4",
-  "description": "axs for Claude Code: team memory (axs brain), one login",
+  "version": "0.2.0",
+  "description": "agexs for Claude Code: team memory (agexs brain), one login",
   "author": {
     "name": "Srino Systems eU",
     "email": "info@srino.net"
@@ -10,14 +10,14 @@
     "server": {
       "type": "string",
       "title": "brain server URL",
-      "description": "Your axs brain server (no trailing slash); keep the default for brain.axs.sh",
-      "default": "https://brain.axs.sh",
+      "description": "Your agexs brain server (no trailing slash); keep the default for the hosted one",
+      "default": "https://brain.agexs.dev",
       "required": false
     },
     "mem": {
       "type": "boolean",
-      "title": "axs brain hooks",
-      "description": "Memory pushes, team rules and lessons (off: axs install claude --no-mem does the same)",
+      "title": "agexs brain hooks",
+      "description": "Memory pushes, team rules and lessons (off: agexs install claude --no-brain does the same)",
       "default": true,
       "required": false
     }

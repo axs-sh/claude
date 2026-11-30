@@ -3,7 +3,7 @@
     "brain": {
       "type": "http",
       "url": "${user_config.server}/mcp",
-      "headersHelper": "\"${CLAUDE_PLUGIN_ROOT}/bin/axs\" brain mcp-headers --client claude"
+      "headersHelper": "\"${CLAUDE_PLUGIN_ROOT}/bin/agexs\" brain mcp-headers --client claude"
     }
   }
 }

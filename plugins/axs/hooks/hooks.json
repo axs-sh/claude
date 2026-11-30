@@ -1,12 +1,12 @@
 {
-  "description": "axs: the axs brain hooks (memory push on session start, prompt, tool batch and shell command, team rules on every tool call, lesson nudge and turn end rules on Stop and SubagentStop). Exec form (no shell) of the bundled axs binary: it reads server and token from its environment and config files (never from args) and fails open (exit 0, no output) on any error. Switches: the plugin option mem, axs install claude --no-brain.",
+  "description": "agexs: the agexs brain hooks (memory push on session start, prompt, tool batch and shell command, team rules on every tool call, lesson nudge and turn end rules on Stop and SubagentStop). Exec form (no shell) of the bundled agexs binary: it reads server and token from its environment and config files (never from args) and fails open (exit 0, no output) on any error. Switches: the plugin option mem, agexs install claude --no-brain.",
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/bin/axs",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/agexs",
             "args": [
               "brain",
               "session-start",
@@ -22,7 +22,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/bin/axs",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/agexs",
             "args": [
               "brain",
               "user-prompt-submit",
@@ -38,7 +38,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/bin/axs",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/agexs",
             "args": [
               "brain",
               "post-tool-batch",
@@ -55,7 +55,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/bin/axs",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/agexs",
             "args": [
               "brain",
               "pre-tool-use",
@@ -71,7 +71,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/bin/axs",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/agexs",
             "args": [
               "brain",
               "stop",
@@ -87,7 +87,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/bin/axs",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/agexs",
             "args": [
               "brain",
               "subagent-stop",

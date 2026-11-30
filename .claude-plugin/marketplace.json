@@ -1,6 +1,6 @@
 {
   "name": "axs",
-  "description": "axs: agent tools for Claude Code (axs brain: team memory)",
+  "description": "The old name of the agexs marketplace: run agexs install claude to move to agexs@agexs",
   "owner": {
     "name": "Srino Systems eU",
     "email": "info@srino.net"
@@ -9,7 +9,7 @@
     {
       "name": "axs",
       "source": "./plugins/axs",
-      "description": "axs brain team memory, one login"
+      "description": "The old name of agexs@agexs (same plugin): run agexs install claude"
     },
     {
       "name": "brain",
@@ -19,7 +19,7 @@
     {
       "name": "mem",
       "source": "./plugins/mem",
-      "description": "The old name of brain (same plugin): install brain@axs instead"
+      "description": "The old name of brain (same plugin): install brain@agexs instead"
     }
   ]
 }
