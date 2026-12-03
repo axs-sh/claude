@@ -22,6 +22,7 @@ Call `review_list`. Settle each item before anything else, one at a time:
 - Proposal to remove: show the memory's card line, the reason and the evidence (`path:line`). Ask "Remove it or keep it?". Remove: `review_resolve(review_id, "retire")`. Keep: `review_resolve(review_id, "keep")`.
 - Proposal to remember where a project's code is: show the project and the paths. Ask "Remember these paths?". Yes: `review_resolve(review_id, "apply")`. No: `review_resolve(review_id, "dismiss")`.
 - Proposed change to an always-on memory: show it briefly and say to confirm it in the dashboard. Do not resolve it.
+- A memory waiting for a confirm (kind `proposed`: a new always-on memory; kind `pending_edit`: an edit of a live one, whose current text stays in force until then): show its card line and the `link`, say a person confirms or rejects it there. Do not resolve it.
 
 ## 2. Memories that might be outdated
 
